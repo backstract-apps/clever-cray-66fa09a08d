@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: clever-cray-66fa09a08d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: clever-cray-66fa09a08d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
